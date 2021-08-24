@@ -1,6 +1,10 @@
 # Meeting Minutes 1
+***
+
 Date/Location: 24-Aug-2021, Google Meet
+
 Attendees: Rahat Shahriar Zawad (RSZ), Yeaminul Haque (YH), Fahim Faisal (FF), Mahmudul Hasan (MH), Hadiuzzaman Sajib (HS), Maruf Billah (MB).
+
 Start Time: 9.00 PM
 End Time: 9.30 PM
 
