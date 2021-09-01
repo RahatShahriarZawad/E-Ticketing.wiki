@@ -20,8 +20,8 @@ End Time: 9.30 PM
 1. Research about  coding standards.
 2. came up with  Documentation Tools.
 
-| Action  | Team |
-| ------------- | ------------- |
-| Coding Standard  | YH, FF, MB |
-| Documentation Tools  | RSZ, MH, HS  |
+| Action  | Team | Due |
+| ------------- | ------------- |----------|
+| Coding Standard  | YH, FF, MB | 28 Aug |
+| Documentation Tools  | RSZ, MH, HS  | 28 AUG |
 
