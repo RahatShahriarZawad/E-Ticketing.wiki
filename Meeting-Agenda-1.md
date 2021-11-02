@@ -1,9 +1,12 @@
 **# Meeting Agenda 1**
-Date/Location: 24-August-2021 at 11:30 in Google Meet
+
+Date/Location: 24-August-2021 at 11:30 in Google Meet.
+
 Information Updates/Reminders
 =============================
 * The next 6-8 weeks, we are going to work on a project.
 * Everyone should be able to use git, github wiki’s, Trello, Slack.
+
 Decisions Needed
 ================
 * Decision about the programming language that the team will use
