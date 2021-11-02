@@ -1,27 +1,27 @@
 # Meeting Minutes 1
 ***
 
-Date/Location: 24-Aug-2021, Google Meet
+Date/Location: 28-Aug-2021, Google Meet
 
 Attendees: Rahat Shahriar Zawad (RSZ), Yeaminul Haque (YH), Fahim Faisal (FF), Mahmudul Hasan (MH), Hadiuzzaman Sajib (HS), Maruf Billah (MB).
 
-Start Time: 9.00 PM
-End Time: 9.30 PM
+Start Time: 11.30 PM
+End Time: 11.55 PM
 
 **Decisions**
 ***
 
-1. Python Programming Language is selected for the project.
-2. Django is selected as a FrameWork.
+1. Coding Standards are selected for the project.
+2. Documentation tools are confiremed.
 
 **Actions**
 ***
 
-1. Research about  coding standards.
-2. came up with  Documentation Tools.
+1. Research User Stories.
+2. came up with Ideas for User Stories.
 
 | Action  | Team | Due |
 | ------------- | ------------- |----------|
-| Coding Standard  | YH, FF, MB | 28 Aug |
-| Documentation Tools  | RSZ, MH, HS  | 28 AUG |
+| User Stories  | YH, FF, MB | 1 Sep |
+| SRS Update  | RSZ, MH, HS  | 1 Sep |
 
