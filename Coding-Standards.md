@@ -33,9 +33,16 @@ Exceptions should be classes, the class naming convention applies here. However,
 class WidgetNotFoundException extends Exception {}
 
 function use_widget($widget_name) {
-  $widget = find_widget($widget_name);
+  
+
+$widget = find_widget($widget_name);
+
 
   if (!$widget) {
+
+
     throw new WidgetNotFoundException("Widget '$widget_name' not found.");
   }
+
+
 }
