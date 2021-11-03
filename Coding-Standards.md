@@ -30,3 +30,12 @@ marks_obtained = GRACE + marks_obtained
 ***
 
 Exceptions should be classes, the class naming convention applies here. However, the suffix “Error” on your exception names (if the exception actually is an error).
+class WidgetNotFoundException extends Exception {}
+
+function use_widget($widget_name) {
+  $widget = find_widget($widget_name);
+
+  if (!$widget) {
+    throw new WidgetNotFoundException("Widget '$widget_name' not found.");
+  }
+}
